@@ -5,4 +5,6 @@ Wanderlust is a full-stack Airbnb clone built with Node.js, Express, MongoDB, an
 
 If you like this project and want to support future development, consider buying me a coffee:  
 
-[![Buy Me A Coffee](https://img.shields.io/badge/☕-Buy%20Me%20a%20Coffee-yellow)](https://buymeacoffee.com/prasadsingsolanki)
+<a href="https://buymeacoffee.com/prasadsingsolanki" target="_blank">
+    <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" height="41" width="174">
+</a>
